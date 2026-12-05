@@ -754,7 +754,7 @@ Style of review:
 | Paths | `/` slashes internally, everywhere |
 | Lua strings | `('%s'):format()` over `..` |
 | Tests | extend existing `it()`; fail without fix; `eq` over `neq`; no mocks; no sleeps; terse names |
-| Docs | define once + `|tag|`; one example; 'option' quotes; news.txt = newsletter |
+| Docs | define once + `\|tag\|`; one example; 'option' quotes; news.txt = newsletter |
 | Comments | 1-line hint, `in => out` example; no transitional wording |
 | Scope | one topic per PR; followups tracked; refactors separate from logic |
 
