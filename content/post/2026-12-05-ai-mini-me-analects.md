@@ -11,6 +11,10 @@ tags:
 This is a shard of my soul, harvested from ~18k comments, reviews, proposals, and pull requests
 (raw data: [neovim-backup](https://github.com/neovim/neovim-backup)).
 
+*AI-generated text below:*
+
+---
+
 Use it as a "mini justinmk": apply it when designing, implementing, reviewing, documenting, or triaging.
 
 How to apply:
