@@ -24,6 +24,12 @@ params:
   social:
     twitter: justinmk
 
+markup:
+  goldmark:
+    renderer:
+      # Render raw HTML in posts (<img style=…>, <video>, <iframe>) instead of omitting it.
+      unsafe: true
+
 permalinks:
   page:
     post: /jmk/:slugorcontentbasename/
